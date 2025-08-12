@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/share"
+        android:title="Share"
+        android:icon="@drawable/share" />
+
+    <item
+        android:id="@+id/contactus"
+        android:title="Contact us"
+        android:icon="@drawable/contactus" />
+
+    <item
+        android:id="@+id/privacy_policy"
+        android:title="Privacy Policy"
+        android:icon="@drawable/privacy_policy" />
+
+
+    <item
+        android:id="@+id/feedback"
+        android:title="Feedback"
+        android:icon="@drawable/feedback" />
+
+    <item
+        android:id="@+id/nav_settings"
+        android:icon="@drawable/settings"
+        android:title="Settings" />
+
+    <item
+        android:id="@+id/signout"
+        android:title="Sign Out"
+        android:icon="@drawable/signout" />
+
+</menu>

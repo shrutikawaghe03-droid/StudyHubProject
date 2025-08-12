@@ -1,0 +1,462 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/scroll"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:padding="20dp"
+    android:layout_marginBottom="30dp"
+    android:background="#F5F5F5"
+    tools:context=".computer_semester1">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <ImageView
+            android:id="@+id/backIcon"
+            android:layout_width="35dp"
+            android:layout_height="35dp"
+            android:layout_marginTop="10dp"
+            android:src="@drawable/back_button"
+            android:contentDescription="Back" />
+
+
+        <androidx.cardview.widget.CardView
+            android:id="@+id/cardView"
+            android:layout_width="match_parent"
+            android:layout_height="160dp"
+            android:layout_below="@id/headerLayout"
+            android:layout_margin="16dp"
+            app:cardCornerRadius="20dp"
+            android:backgroundTint="#7EB3E0"
+            android:elevation="4dp">
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:padding="16dp">
+
+                <TextView
+                    android:id="@+id/tagline"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="20dp"
+                    android:text="Semester \n       '1'"
+                    android:textColor="@color/black"
+                    android:layout_centerInParent="true"
+                    android:textStyle="bold"
+                    android:textSize="35sp" />
+
+            </RelativeLayout>
+        </androidx.cardview.widget.CardView>
+
+
+
+        <!-- Basic Science -->
+        <LinearLayout
+            android:id="@+id/basic_science_header"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:background="@drawable/card_bg"
+            android:padding="16dp"
+            android:layout_marginTop="20dp"
+            android:gravity="center_vertical"
+            android:layout_marginBottom="6dp">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Basic Science"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:textColor="#000" />
+
+            <ImageView
+                android:id="@+id/basic_science_arrow"
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:src="@drawable/ic_arrow_drop_down"
+                android:rotation="0" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/basic_science_body"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="12dp"
+            android:layout_marginBottom="10dp"
+            android:background="@drawable/body_bg"
+            android:visibility="gone">
+
+            <TextView
+                android:id="@+id/com_sem1_sci_syllabus"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="12dp"
+                android:text="Syllabus"
+                android:textSize="16sp"
+                android:layout_marginTop="10dp"
+                android:background="@drawable/card_bachground"
+                android:textColor="#000000" />
+
+
+            <TextView
+                android:id="@+id/com_sem1_sci_chem_labmanual"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="12dp"
+                android:background="@drawable/card_bachground"
+                android:text="Chemistry Lab Manual"
+                android:textSize="16sp"
+                android:layout_marginTop="10dp"
+                android:textColor="#000000" />
+            <TextView
+                android:id="@+id/com_sem1_sci_phy_labmanual"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="12dp"
+                android:layout_marginTop="10dp"
+                android:background="@drawable/card_bachground"
+                android:text="Physics Lab Manual"
+                android:textSize="16sp"
+                android:textColor="#000000" />
+        </LinearLayout>
+
+        <!-- Basic Mathematics -->
+        <LinearLayout
+            android:id="@+id/basic_math_header"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:background="@drawable/card_bg"
+            android:padding="16dp"
+            android:gravity="center_vertical"
+            android:layout_marginBottom="6dp">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Basic Mathematics"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:textColor="#000" />
+
+            <ImageView
+                android:id="@+id/basic_math_arrow"
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:src="@drawable/ic_arrow_drop_down"
+                android:rotation="0" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/basic_math_body"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_marginBottom="10dp"
+            android:padding="12dp"
+            android:background="@drawable/body_bg"
+            android:visibility="gone">
+
+            <TextView
+                android:id="@+id/com_sem1_math_syllabus"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="12dp"
+                android:text="Syllabus"
+                android:layout_marginTop="10dp"
+                android:background="@drawable/card_bachground"
+                android:textSize="16sp"
+                android:textColor="#000000" />
+        </LinearLayout>
+
+        <!-- Communication Skills -->
+        <LinearLayout
+            android:id="@+id/communication_header"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:background="@drawable/card_bg"
+            android:padding="16dp"
+            android:gravity="center_vertical"
+            android:layout_marginBottom="6dp">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Communication Skills"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:textColor="#000" />
+
+            <ImageView
+                android:id="@+id/communication_arrow"
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:src="@drawable/ic_arrow_drop_down"
+                android:rotation="0" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/communication_body"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="12dp"
+            android:layout_marginBottom="10dp"
+            android:background="@drawable/body_bg"
+            android:visibility="gone">
+
+            <TextView
+                android:id="@+id/com_sem1_comm_syllabus"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="12dp"
+                android:text="Syllabus"
+                android:layout_marginTop="10dp"
+                android:textSize="16sp"
+                android:background="@drawable/card_bachground"
+                android:textColor="#000000" />
+        </LinearLayout>
+
+
+        <!-- Basic Science -->
+        <LinearLayout
+            android:id="@+id/Fundamentals_of_ICT"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:background="@drawable/card_bg"
+            android:padding="16dp"
+            android:gravity="center_vertical"
+            android:layout_marginBottom="6dp">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Fundamentals of ICT"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:textColor="#000" />
+
+            <ImageView
+                android:id="@+id/Fundamentals_of_ICT_arrow"
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:src="@drawable/ic_arrow_drop_down"
+                android:rotation="0" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/Fundamentals_of_ICT_body"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="12dp"
+            android:layout_marginBottom="10dp"
+            android:background="@drawable/body_bg"
+            android:visibility="gone">
+
+            <TextView
+                android:id="@+id/com_sem1_ICT_syllabus"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="12dp"
+                android:text="Syllabus"
+                android:textSize="16sp"
+                android:layout_marginTop="10dp"
+                android:background="@drawable/card_bachground"
+                android:textColor="#000000" />
+
+
+            <TextView
+                android:id="@+id/com_sem1_ICT_manual"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="12dp"
+                android:background="@drawable/card_bachground"
+                android:text="Lab Manual"
+                android:textSize="16sp"
+                android:layout_marginTop="10dp"
+                android:textColor="#000000" />
+        </LinearLayout>
+
+        <!-- Basic Science -->
+        <LinearLayout
+            android:id="@+id/WPC"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:background="@drawable/card_bg"
+            android:padding="16dp"
+            android:gravity="center_vertical"
+            android:layout_marginBottom="6dp">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Engineering Workshop Practice"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:textColor="#000" />
+
+            <ImageView
+                android:id="@+id/WPC_arrow"
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:src="@drawable/ic_arrow_drop_down"
+                android:rotation="0" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/WPC_body"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="12dp"
+            android:layout_marginBottom="10dp"
+            android:background="@drawable/body_bg"
+            android:visibility="gone">
+
+            <TextView
+                android:id="@+id/com_sem1_WPC_syllabus"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="12dp"
+                android:text="Syllabus"
+                android:textSize="16sp"
+                android:layout_marginTop="10dp"
+                android:background="@drawable/card_bachground"
+                android:textColor="#000000" />
+
+
+            <TextView
+                android:id="@+id/com_sem1_WPC_manual"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="12dp"
+                android:background="@drawable/card_bachground"
+                android:text="Lab Manual"
+                android:textSize="16sp"
+                android:layout_marginTop="10dp"
+                android:textColor="#000000" />
+        </LinearLayout>
+
+        <!-- Basic Science -->
+        <LinearLayout
+            android:id="@+id/Yoga"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:background="@drawable/card_bg"
+            android:padding="16dp"
+            android:gravity="center_vertical"
+            android:layout_marginBottom="6dp">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Yoga and Meditation"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:textColor="#000" />
+
+            <ImageView
+                android:id="@+id/meditation_arrow"
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:src="@drawable/ic_arrow_drop_down"
+                android:rotation="0" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/meditation_body"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="12dp"
+            android:layout_marginBottom="10dp"
+            android:background="@drawable/body_bg"
+            android:visibility="gone">
+
+            <TextView
+                android:id="@+id/com_sem1_Yoga_syllabus"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="12dp"
+                android:text="Syllabus"
+                android:textSize="16sp"
+                android:layout_marginTop="10dp"
+                android:background="@drawable/card_bachground"
+                android:textColor="#000000" />
+        </LinearLayout>
+
+
+        <!-- Basic Science -->
+        <LinearLayout
+            android:id="@+id/graphics"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:background="@drawable/card_bg"
+            android:padding="16dp"
+            android:gravity="center_vertical"
+            android:layout_marginBottom="6dp">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Engineering Graphics"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:textColor="#000" />
+
+            <ImageView
+                android:id="@+id/Engineering_Graphics_arrow"
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:src="@drawable/ic_arrow_drop_down"
+                android:rotation="0" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/Engineering_Graphics_body"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="12dp"
+            android:layout_marginBottom="10dp"
+            android:background="@drawable/body_bg"
+            android:visibility="gone">
+
+            <TextView
+                android:id="@+id/com_sem1_graphics_syllabus"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="12dp"
+                android:text="Syllabus"
+                android:textSize="16sp"
+                android:layout_marginTop="10dp"
+                android:background="@drawable/card_bachground"
+                android:textColor="#000000" />
+        </LinearLayout>
+
+    </LinearLayout>
+
+
+
+</androidx.core.widget.NestedScrollView>

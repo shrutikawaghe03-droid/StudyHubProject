@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".Register">
+
+    <ImageView
+        android:id="@+id/Register_back_button"
+        android:layout_width="50dp"
+        android:layout_height="50dp"
+        android:contentDescription="@string/todo8"
+        android:src="@drawable/back"
+        android:layout_marginTop="20dp"
+        android:layout_marginStart="5dp" />
+
+    <TextView
+        android:id="@+id/Register_create_acc"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/create_account"
+        android:textSize="35sp"
+        android:textStyle="bold"
+        android:textColor="@color/dark_blue"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="60dp"/>
+    <TextView
+        android:id="@+id/Register_personal_data"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/enter_your_personal_data"
+        android:textSize="20sp"
+        android:textStyle="normal"
+        android:textColor="@color/black"
+        android:layout_centerHorizontal="true"
+        android:layout_below="@id/Register_create_acc"
+        android:layout_marginTop="10dp"/>
+
+    <com.google.android.material.textfield.TextInputLayout
+        android:id="@+id/Register_full_name"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:boxBackgroundMode="outline"
+        android:hint="@string/full_name"
+        app:boxStrokeColor="@color/dark_blue"
+        app:boxBackgroundColor="@color/light_blue"
+        app:startIconDrawable="@drawable/profile_icon"
+        app:hintTextAppearance="@style/CustomHintTextStyle"
+        android:textColorHint="@color/dark_blue"
+        android:padding="10dp"
+        android:layout_marginTop="40dp"
+        android:layout_below="@id/Register_personal_data"
+        style="@style/RoundedTextInputStyle"
+        app:startIconTint="@color/dark_blue">
+
+        <com.google.android.material.textfield.TextInputEditText
+            android:id="@+id/name_input"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:inputType="textEmailAddress" />
+    </com.google.android.material.textfield.TextInputLayout>
+
+
+    <com.google.android.material.textfield.TextInputLayout
+        android:id="@+id/Register_email"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:boxBackgroundMode="outline"
+        android:hint="@string/email"
+        app:boxStrokeColor="@color/dark_blue"
+        android:layout_below="@id/Register_full_name"
+        app:boxBackgroundColor="@color/light_blue"
+        app:startIconDrawable="@drawable/emailid_icon"
+        app:hintTextAppearance="@style/CustomHintTextStyle"
+        android:textColorHint="@color/dark_blue"
+        android:padding="10dp"
+        style="@style/RoundedTextInputStyle"
+        app:startIconTint="@color/dark_blue">
+
+        <com.google.android.material.textfield.TextInputEditText
+            android:id="@+id/email_input"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:inputType="textEmailAddress" />
+    </com.google.android.material.textfield.TextInputLayout>
+
+    <com.google.android.material.textfield.TextInputLayout
+        android:id="@+id/Register_phone"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:boxBackgroundMode="outline"
+        android:hint="@string/mobile_number"
+        app:boxStrokeColor="@color/dark_blue"
+        android:layout_below="@id/Register_email"
+        app:boxBackgroundColor="@color/light_blue"
+        app:startIconDrawable="@drawable/phone_icon"
+        app:hintTextAppearance="@style/CustomHintTextStyle"
+        android:textColorHint="@color/dark_blue"
+        android:padding="10dp"
+        style="@style/RoundedTextInputStyle"
+        app:startIconTint="@color/dark_blue">
+
+        <com.google.android.material.textfield.TextInputEditText
+            android:id="@+id/phone_input"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:inputType="phone" />
+    </com.google.android.material.textfield.TextInputLayout>
+
+    <com.google.android.material.textfield.TextInputLayout
+        android:id="@+id/Register_password"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/Register_phone"
+        app:boxBackgroundMode="outline"
+        android:hint="@string/password1"
+        app:boxStrokeColor="@color/dark_blue"
+        app:boxBackgroundColor="@color/light_blue"
+        app:startIconDrawable="@drawable/password_icon"
+        app:hintTextAppearance="@style/CustomHintTextStyle"
+        android:textColorHint="@color/dark_blue"
+        android:padding="10dp"
+        style="@style/RoundedTextInputStyle"
+        app:endIconMode="password_toggle"
+        app:endIconTint="@color/dark_blue"
+        app:startIconTint="@color/dark_blue">
+
+        <com.google.android.material.textfield.TextInputEditText
+            android:id="@+id/password_input"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:inputType="textPassword" />
+    </com.google.android.material.textfield.TextInputLayout>
+
+    <com.google.android.material.textfield.TextInputLayout
+        android:id="@+id/Register_confirm_pass"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/Register_password"
+        app:boxBackgroundMode="outline"
+        android:hint="@string/confirm_password"
+        app:boxStrokeColor="@color/dark_blue"
+        app:boxBackgroundColor="@color/light_blue"
+        app:startIconDrawable="@drawable/password_icon"
+        app:hintTextAppearance="@style/CustomHintTextStyle"
+        android:textColorHint="@color/dark_blue"
+        android:padding="10dp"
+        style="@style/RoundedTextInputStyle"
+        app:endIconMode="password_toggle"
+        app:endIconTint="@color/dark_blue"
+        app:startIconTint="@color/dark_blue">
+
+        <com.google.android.material.textfield.TextInputEditText
+            android:id="@+id/confirm_password"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:inputType="textPassword" />
+    </com.google.android.material.textfield.TextInputLayout>
+
+    <Button
+        android:id="@+id/Resister_signup"
+        android:layout_width="380dp"
+        android:layout_height="wrap_content"
+        android:text="@string/up"
+        android:layout_marginTop="50dp"
+        android:layout_centerHorizontal="true"
+        style="@style/button_txt"
+        android:backgroundTint="@color/dark_blue"
+        android:layout_below="@id/Register_confirm_pass"/>
+
+</RelativeLayout>

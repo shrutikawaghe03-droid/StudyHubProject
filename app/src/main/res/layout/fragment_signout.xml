@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/signout"
+    tools:context=".fragment.signout"
+    android:background="@drawable/shade1">
+
+    <ImageView
+        android:id="@+id/bluelogout"
+        android:layout_width="70dp"
+        android:layout_height="70dp"
+        android:contentDescription="@string/todo33"
+        android:src="@drawable/logout"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="210dp"/>
+
+    <TextView
+        android:id="@+id/textlogout"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/out3"
+        android:layout_below="@id/bluelogout"
+        android:layout_centerHorizontal="true"
+        android:textColor="#242323"
+        android:fontFamily="serif"
+        android:textSize="32sp"/>
+
+    <TextView
+        android:id="@+id/input"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/signout"
+        android:layout_below="@id/textlogout"
+        android:textColor="#242323"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="20dp"
+        android:textSize="20sp"/>
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/yes_button"
+        android:layout_width="110dp"
+        android:layout_height="50dp"
+        android:text="@string/yes"
+        android:layout_below="@id/input"
+        android:layout_marginTop="30dp"
+        android:textColor="@color/white"
+        android:textStyle="bold"
+        android:textSize="19sp"
+        android:layout_marginStart="70dp"
+        style="@style/Widget.MaterialComponents.Button"
+        app:backgroundTint="#007CD7" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/no_button"
+        android:layout_width="110dp"
+        android:layout_height="50dp"
+        android:text="@string/no"
+        android:layout_below="@id/input"
+        android:layout_marginTop="30dp"
+        android:textColor="@color/white"
+        android:textSize="19sp"
+        android:textStyle="bold"
+        android:layout_marginStart="210dp"
+        style="@style/Widget.MaterialComponents.Button"
+        app:backgroundTint="#3F9ADE" />
+
+</RelativeLayout>

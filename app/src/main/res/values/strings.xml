@@ -1,0 +1,226 @@
+<resources>
+
+    <string name="app_name">StudyHubProject</string>
+    <string name="gallery">Gallery</string>
+
+
+    <string name="editext">Add documents from your phone or\nopen camera to scan new documents !!</string>
+    <string name="feedback">We appreciate your \n \t\t\t\t\t\t feedback !!!</string>
+
+    <string name="hint">We are always looking for ways to\n\t\t\t\t\t improve your experience. \nPlease take a moment to
+    evaluate\n\t\t\t\t\tand tell us what you think.</string>
+    <string name="improve">Write your experience here \n(optional)</string>
+
+    <string name="open_drawer">Open Navigation Drawer</string>
+    <string name="close_drawer">Close Navigation Drawer</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="contact">Get In Touch With Us !!! Drop a message here…</string>
+    <string name="signout">\t\t\tAre you sure? Do you really\n want to sign out from the app?</string>
+
+
+    <string-array name="language_options">
+        <item>English</item>
+        <item>Marathi</item>
+        <item>Hindi</item>
+    </string-array>
+
+    <string-array name="font_sizes">
+        <item>Small</item>
+        <item>Medium</item>
+        <item>Large</item>
+    </string-array>
+
+    <string name="privacy_policy">
+    <![CDATA[
+    Privacy Policy for Study Hub :\n\nThank you for using Study Hub!!  \nThis Privacy Policy explains how we collect, use, and protect your information when you use our application.\n
+\n
+1. Information We Collect\nWe do NOT collect any personal information from our users. Study Hub is designed to give you access to study materials such as:\n
+- MSBTE K-Scheme syllabus\n
+- Model answer papers\n
+- Lab manuals\nWe do not require user login, and we do not store any personal data.\n
+\n
+2. Storage of Documents\n
+All study materials are stored within the app or downloaded to your device for offline access. We do not upload or share your files.\n
+\n
+3. Permissions\n
+The app may request the following permissions:\n
+- Storage Access: To save and open PDF documents.\n
+- Camera Access (if applicable): For features like document scanning. Camera usage is limited to within the app and not stored or shared.\nPermissions are used only to provide a better user experience and are not used to collect personal data.\n
+\n
+4. Third-Party Services\nWe do not share your data with any third-party services.\n
+\n
+5. Children’s Privacy\nStudy Hub is safe for students of all ages, including those under 18. We do not collect or share any personal information.\n
+\n
+6. Changes to This Policy\nWe may update this Privacy Policy in the future. Any changes will be posted in the app.\n
+\n
+7. Contact Us\nIf you have any questions about this Privacy Policy, please contact us at:\nEmail: [studyhub2024@gmail.com]\n
+
+    ]]>
+
+</string>
+    <string name="msbte">Select your department to view MSBTE K-Scheme syllabus and study materials !!!</string>
+    <string name="info">What information do we collect about you ?</string>
+    <string name="submit">Submit</string>
+    <string name="rate_your_experience">Rate Your Experience</string>
+    <string name="todo">TODO</string>
+    <string name="contact_us">Contact Us</string>
+    <string name="submit1">Submit</string>
+    <string name="message">Message</string>
+    <string name="chemical_engineering_nturning_reactions_ninto_reality">Chemical Engineering: \nTurning reactions \ninto reality.</string>
+    <string name="back">Back</string>
+    <string name="chemical_engineering">Chemical Engineering</string>
+    <string name="semester_1">Semester 1</string>
+    <string name="semester_2">Semester 2</string>
+    <string name="semester_3">Semester 3</string>
+    <string name="semester_4">Semester 4</string>
+    <string name="semester_5">Semester 5</string>
+    <string name="semester_6">Semester 6</string>
+    <string name="back1">Back</string>
+    <string name="civil_engineering">Civil Engineering</string>
+    <string name="civil">Civil Engineering:\n The silent force\n behind every \nstrong structure.</string>
+    <string name="sem1">Semester 1</string>
+    <string name="sem2">Semester 2</string>
+    <string name="sem3">Semester 3</string>
+    <string name="sem4">Semester 4</string>
+    <string name="sem5">Semester 5</string>
+    <string name="sem6">Semester 6</string>
+    <string name="back2">Back</string>
+    <string name="electrical_engineering">Electrical Engineering</string>
+    <string name="electrical">Electrical engineering: \nWhere current flows, \nideas grow</string>
+    <string name="s1">Semester 1</string>
+    <string name="s2">Semester 2</string>
+    <string name="s3">Semester 3</string>
+    <string name="s4">Semester 4</string>
+    <string name="s5">Semester 5</string>
+    <string name="s6">Semester 6</string>
+    <string name="back3">Back</string>
+    <string name="entc_engineering">ENTC Engineering</string>
+    <string name="entc">ENTC engineering: \nThe signal behind \nsmarter technology.</string>
+    <string name="se1">Semester 1</string>
+    <string name="se2">Semester 2</string>
+    <string name="se3">Semester 3</string>
+    <string name="se4">Semester 4</string>
+    <string name="se5">Semester 5</string>
+    <string name="se6">Semester 6</string>
+    <string name="back4">Back</string>
+    <string name="instrumentation_engineering">Instrumentation Engineering</string>
+    <string name="instru">Instrumentation \nEngineering: \n The brain behind \nindustrial automation.</string>
+    <string name="m1">Semester 1</string>
+    <string name="m2">Semester 2</string>
+    <string name="m3">Semester 3</string>
+    <string name="m4">Semester 4</string>
+    <string name="m5">Semester 5</string>
+    <string name="m6">Semester 6</string>
+    <string name="email_id">Email id</string>
+    <string name="password">Password</string>
+    <string name="forget_password">Forget Password?</string>
+    <string name="login">Login</string>
+    <string name="don_t_have_an_account">Don\'t have an account?</string>
+    <string name="sign_up">Sign up</string>
+    <string name="todo1">TODO</string>
+    <string name="todo2">TODO</string>
+    <string name="back5">Back</string>
+    <string name="mechanical_engineering">Mechanical Engineering</string>
+    <string name="mechanical">Mechanical Engineering: \nWhere ideas take shape.</string>
+    <string name="t1">Semester 1</string>
+    <string name="t2">Semester 2</string>
+    <string name="t3">Semester 3</string>
+    <string name="t4">Semester 4</string>
+    <string name="t5">Semester 5</string>
+    <string name="t6">Semester 6</string>
+    <string name="back6">Back</string>
+    <string name="mechatronics_engineering">Mechatronics Engineering</string>
+    <string name="mk">Mechatronics engineering: \nDriven by logic, \npowered by design, \ncontrolled by code.</string>
+    <string name="e1">Semester 1</string>
+    <string name="e2">Semester 2</string>
+    <string name="e3">Semester 3</string>
+    <string name="e4">Semester 4</string>
+    <string name="e5">Semester 5</string>
+    <string name="e6">Semester 6</string>
+    <string name="todo8">TODO</string>
+    <string name="create_account">Create Account</string>
+    <string name="enter_your_personal_data">Enter Your Personal Data</string>
+    <string name="full_name">Full Name</string>
+    <string name="email">Email id</string>
+    <string name="mobile_number">Mobile Number</string>
+    <string name="password1">Password</string>
+    <string name="confirm_password">Confirm Password</string>
+    <string name="up">Sign up</string>
+    <string name="back9">Back</string>
+    <string name="computer_engineering">Computer Engineering</string>
+    <string name="computer">Computer engineering: \nwhere innovation\n meets precision</string>
+    <string name="r1">Semester 1</string>
+    <string name="r2">Semester 2</string>
+    <string name="r3">Semester 3</string>
+    <string name="r4">Semester 4</string>
+    <string name="r5">Semester 5</string>
+    <string name="r6">Semester 6</string>
+    <string name="create_an_account">Create an account</string>
+    <string name="sign_in">Sign in</string>
+    <string name="maximize_success">Maximize Success</string>
+    <string name="simplify_study">Simplify Study</string>
+    <string name="title">Title</string>
+    <string name="expand">Expand</string>
+    <string name="syllabus">Syllabus</string>
+    <string name="chemistry_lab_manual">Chemistry Lab Manual</string>
+    <string name="physics_lab_manual">Physics Lab Manual</string>
+    <string name="todo0">TODO</string>
+    <string name="todo10">TODO</string>
+    <string name="name">Name</string>
+    <string name="email_id1">Email ID</string>
+    <string name="todo12">TODO</string>
+    <string name="gallery1">Gallery</string>
+    <string name="camera">Camera</string>
+    <string name="todo13">TODO</string>
+    <string name="todo15">TODO</string>
+    <string name="todo16">TODO</string>
+    <string name="computer_engineering1">Computer Engineering</string>
+    <string name="entc_engineering1">ENTC Engineering</string>
+    <string name="todo17">TODO</string>
+    <string name="todo18">TODO</string>
+    <string name="todo19">TODO</string>
+    <string name="todo20">TODO</string>
+    <string name="electrical_engineering1">Electrical Engineering</string>
+    <string name="mechanical_engineering1">Mechanical Engineering</string>
+    <string name="todo21">TODO</string>
+    <string name="todo22">TODO</string>
+    <string name="civil_engineering1">Civil Engineering</string>
+    <string name="mechatronics_engineering1">Mechatronics Engineering</string>
+    <string name="todo23">TODO</string>
+    <string name="todo24">TODO</string>
+    <string name="instrumentation_engineering1">Instrumentation Engineering</string>
+    <string name="chemical_engineering1">Chemical Engineering</string>
+    <string name="todo25">TODO</string>
+    <string name="privacy_policy1">Privacy Policy</string>
+    <string name="decline">Decline</string>
+    <string name="i_agree">I Agree</string>
+    <string name="todo26">TODO</string>
+    <string name="profile">Profile</string>
+    <string name="todo27">TODO</string>
+    <string name="edit">Edit</string>
+    <string name="name1">Name</string>
+    <string name="name3">Name</string>
+    <string name="email_id3">Email ID</string>
+    <string name="email_id4">Email ID</string>
+    <string name="mobile_no1">Mobile No.</string>
+    <string name="mobile_no2">Mobile No.</string>
+    <string name="edit_profile">Edit Profile</string>
+    <string name="todo28">TODO</string>
+    <string name="settings">Settings</string>
+    <string name="language">Language</string>
+    <string name="todo29">TODO</string>
+    <string name="todo30">TODO</string>
+    <string name="notifications">Notifications</string>
+    <string name="todo31">TODO</string>
+    <string name="dark_mode">Dark Mode</string>
+    <string name="todo32">TODO</string>
+    <string name="font_size">Font Size</string>
+    <string name="todo33">TODO</string>
+    <string name="out3">Sign out</string>
+    <string name="yes">Yes</string>
+    <string name="no">No</string>
+    <string name="study_hub">Study Hub</string>
+    <string name="todo35">TODO</string>
+
+</resources>

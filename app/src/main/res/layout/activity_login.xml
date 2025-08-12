@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".login">
+
+    <ImageView
+        android:id="@+id/Login_back_button"
+        android:layout_width="50dp"
+        android:layout_height="50dp"
+        android:contentDescription="@string/todo1"
+        android:src="@drawable/back"
+        android:layout_marginTop="20dp"
+        android:layout_marginStart="5dp" />
+
+    <ImageView
+        android:id="@+id/login_img"
+        android:layout_width="300dp"
+        android:layout_height="300dp"
+        android:contentDescription="@string/todo2"
+        android:src="@drawable/computer_login"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="30dp"/>
+
+        <com.google.android.material.textfield.TextInputLayout
+            android:id="@+id/Login_email"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/login_img"
+            app:boxBackgroundColor="@color/light_blue"
+            app:boxBackgroundMode="outline"
+            app:boxStrokeColor="@color/dark_blue"
+            app:startIconDrawable="@drawable/emailid_icon"
+            app:hintTextAppearance="@style/CustomHintTextStyle"
+            android:textColorHint="@color/dark_blue"
+            android:padding="10dp"
+            style="@style/RoundedTextInputStyle"
+            app:startIconTint="@color/dark_blue"
+            android:hint="@string/email_id">
+
+        <com.google.android.material.textfield.TextInputEditText
+            android:id="@+id/email_id"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:inputType="textEmailAddress" />
+    </com.google.android.material.textfield.TextInputLayout>
+
+    <com.google.android.material.textfield.TextInputLayout
+        android:id="@+id/Login_password"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/Login_email"
+        app:boxBackgroundMode="outline"
+        app:boxStrokeColor="@color/dark_blue"
+        app:boxBackgroundColor="@color/light_blue"
+        app:startIconDrawable="@drawable/password_icon"
+        app:hintTextAppearance="@style/CustomHintTextStyle"
+        android:textColorHint="@color/dark_blue"
+        android:padding="10dp"
+        style="@style/RoundedTextInputStyle"
+        app:endIconMode="password_toggle"
+        app:endIconTint="@color/dark_blue"
+        app:startIconTint="@color/dark_blue"
+        android:textAlignment="viewStart"
+        android:hint="@string/password">
+
+        <com.google.android.material.textfield.TextInputEditText
+            android:id="@+id/password"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:inputType="textPassword" />
+    </com.google.android.material.textfield.TextInputLayout>
+
+    <TextView
+        android:id="@+id/Login_forget_pass"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/forget_password"
+        android:textColor="@color/dark_blue"
+        android:textSize="15sp"
+        android:layout_marginStart="250dp"
+        android:layout_below="@id/Login_password"/>
+
+    <Button
+        android:id="@+id/Login_Button"
+        android:layout_width="380dp"
+        android:layout_height="wrap_content"
+        android:text="@string/login"
+        android:layout_marginTop="100dp"
+        android:layout_centerHorizontal="true"
+        style="@style/button_txt"
+        android:backgroundTint="@color/dark_blue"
+        android:layout_below="@id/Login_forget_pass"/>
+    <TextView
+
+        android:id="@+id/Login_dont_account"
+        android:layout_width="wrap_content"
+        android:layout_marginTop="30dp"
+        android:layout_height="wrap_content"
+        android:text="@string/don_t_have_an_account"
+        android:layout_marginStart="60dp"
+        android:textColor="#67757575"
+        android:layout_below="@id/Login_Button"
+        android:textSize="20sp"/>
+
+    <TextView
+        android:id="@+id/Login_signup"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/sign_up"
+        android:textColor="@color/dark_blue"
+        android:layout_marginStart="270dp"
+        android:layout_alignBaseline="@id/Login_dont_account"
+        android:textSize="20sp"/>
+
+
+</RelativeLayout>
